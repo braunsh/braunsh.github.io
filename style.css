@@ -53,7 +53,7 @@ html { scroll-behavior: smooth; }
 
 /* photos */
 .photo { display: block; width: 100%; height: auto; object-fit: cover; filter: grayscale(100%); }
-.portrait { max-width: 400px; aspect-ratio: 2 / 3; flex-shrink: 0; }
+.portrait { max-width: 460px; aspect-ratio: 840 / 815; flex-shrink: 0; }
 .how { display: grid; grid-template-columns: 1fr 380px; gap: 80px; align-items: start; }
 .sitting { aspect-ratio: 900 / 1214; }
 .text { max-width: 640px; font-size: 22px; line-height: 1.5; }
