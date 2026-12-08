@@ -72,6 +72,7 @@ html { scroll-behavior: smooth; }
 .section { padding: 110px 0; border-top: 1px solid var(--ink); }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
 .two p { color: var(--soft); margin-bottom: 14px; }
+.two .tag { color: var(--accent); font-weight: 700; font-size: 20px; letter-spacing: -.01em; margin-bottom: 18px; }
 .lines { max-width: 700px; font-size: 22px; }
 .lines p { margin-bottom: 14px; }
 .small { color: var(--soft); font-size: 17px; margin-top: 28px; }
