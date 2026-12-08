@@ -45,7 +45,16 @@ h3 { font-size: 28px; letter-spacing: -.02em; margin-bottom: 14px; }
 }
 .scroll:hover { color: var(--ink); }
 @keyframes nudge { 50% { transform: translateY(8px); } }
-@media (prefers-reduced-motion: reduce) { .scroll { animation: none; } }
+/* hero animation: one step, then the next */
+.hero .line { display: inline-block; opacity: 0; transform: translateY(0.35em); animation: stepIn .9s cubic-bezier(.2,.7,.2,1) forwards; }
+.hero .l1 { animation-delay: .2s; }
+.hero .l2 { animation-delay: 1s; }
+.hero .scroll { opacity: 0; animation: fadeIn .8s ease 1.9s forwards, nudge 2s ease-in-out 2.7s infinite; }
+@keyframes stepIn { to { opacity: 1; transform: none; } }
+@keyframes fadeIn { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero .line, .hero .scroll { animation: none; opacity: 1; transform: none; }
+}
 html { scroll-behavior: smooth; }
 
 .opening { padding: 110px 0 120px; border-top: 1px solid var(--ink); }
