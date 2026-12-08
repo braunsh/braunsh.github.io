@@ -46,10 +46,10 @@ h3 { font-size: 28px; letter-spacing: -.02em; margin-bottom: 14px; }
 .scroll:hover { color: var(--ink); }
 @keyframes nudge { 50% { transform: translateY(8px); } }
 /* hero animation: one step, then the next */
-.hero .line { display: inline-block; opacity: 0; transform: translateY(0.35em); animation: stepIn 1.6s cubic-bezier(.2,.7,.2,1) forwards; }
-.hero .l1 { animation-delay: .4s; }
-.hero .l2 { animation-delay: 2s; }
-.hero .scroll { opacity: 0; animation: fadeIn 1.2s ease 3.6s forwards, nudge 2s ease-in-out 4.8s infinite; }
+.hero .line { display: inline-block; opacity: 0; transform: translateY(0.35em); animation: stepIn 1.3s cubic-bezier(.2,.7,.2,1) forwards; }
+.hero .l1 { animation-delay: .2s; }
+.hero .l2 { animation-delay: 1s; }
+.hero .scroll { opacity: 0; animation: fadeIn 1s ease 2.1s forwards, nudge 2s ease-in-out 3.1s infinite; }
 @keyframes stepIn { to { opacity: 1; transform: none; } }
 @keyframes fadeIn { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
