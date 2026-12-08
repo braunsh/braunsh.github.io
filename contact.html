@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get in touch · Sharon Braun</title>
+<meta name="description" content="Book a free first conversation with Sharon Braun. Online, in English, Hebrew or Spanish.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="index.html">Sharon Braun</a>
+    <nav><a href="index.html">← Home</a></nav>
+  </header>
+
+  <main class="contact">
+    <h1>Get in<br><span class="fade">touch.</span></h1>
+    <p class="intro">The first conversation is free. We'll talk about where you are and what you'd like to change, online, in English, Hebrew or Spanish.</p>
+
+    <!-- TODO: replace FORM_ID with your Formspree form ID (formspree.io → New form). Until then, the form will not send. -->
+    <form action="https://formspree.io/f/FORM_ID" method="POST">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="message">What's on your mind? <span class="opt">(optional)</span></label>
+      <textarea id="message" name="message"></textarea>
+
+      <input type="hidden" name="_subject" value="New message from your website">
+      <button class="link" type="submit">Send →</button>
+    </form>
+  </main>
+
+  <footer><span>Sharon Braun · Leadership and career coaching</span><span>Online</span></footer>
+</div>
+
+</body>
+</html>
